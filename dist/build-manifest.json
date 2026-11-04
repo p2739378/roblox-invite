@@ -1,0 +1,10 @@
+{
+  "inputs_sha256": {
+    "world/scene.luau": "5600a0914966b7afbb7525da23d3f6f50ca4b561ab7ee9531e72a5c0f5a60298",
+    "world/finalize.luau": "315f1fbbb9aaa6abb0fe9ab398e80c3249be7063a5d328190d9771f49e8ab944",
+    "world/extensions.luau": "9b939cf97b44bd61c5ac4901a23048e1dcbdd64e2b5dd3916e2fde8475193ca9",
+    "src/MayhemServer.server.luau": "628d5ca43f69569663d6fe66ade46ca220011db22f7bfbff965e57e6e5599706",
+    "src/MayhemClient.client.luau": "06b334376e3088b00aba63990040f17cb7e4163713805c1d54c7d1b1fbfeabdf"
+  },
+  "chunks": 6
+}

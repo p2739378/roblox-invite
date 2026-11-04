@@ -1,0 +1,182 @@
+{
+  ".gitattributes": {
+    "bytes": 144,
+    "sha256": "39357c9355027a0b722f881ef9052adfa1329267006bee3bd5a8a8be471792eb"
+  },
+  ".gitignore": {
+    "bytes": 71,
+    "sha256": "ea29767acaf7393de5449ef20604afd41e32b0985f626c33722bf8ff5c2315d0"
+  },
+  "AGENTS.md": {
+    "bytes": 2423,
+    "sha256": "c6ba3fef7646e9bb193e8c933f84a79f787aae08c7a08031b9a8a22e8753fe2b"
+  },
+  "assets/images/.gitkeep": {
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "assets/manifest.json": {
+    "bytes": 209,
+    "sha256": "9144d7193f1cddafd62d73fe8d1588bdf830d5ba8ad1ad369f063d53f19a2d6a"
+  },
+  "assets/models/.gitkeep": {
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "assets/README.md": {
+    "bytes": 735,
+    "sha256": "742b77465df082775e119218f68daa544b9a34605ec3109139243a7474187b8a"
+  },
+  "cloud/FIRST-TASK.txt": {
+    "bytes": 1095,
+    "sha256": "12572eaefae24b1d4f7996d8ec01481bf495b1175adc9563bff433ce65d6dc3e"
+  },
+  "cloud/SETUP-PROMPT.txt": {
+    "bytes": 1010,
+    "sha256": "33c7a3f25b9a0c68094fb49e0665c9b369f32df4829df239cff63834ea513d58"
+  },
+  "cloud/setup.sh": {
+    "bytes": 181,
+    "sha256": "fab71f143eb3a029917744177416f7e7ff87280beadc0631a7799e203aae539b"
+  },
+  "dist/build-manifest.json": {
+    "bytes": 545,
+    "sha256": "9569025dc79ea7fe026def847e606ef470730542f6f4944b816b383a47375b04"
+  },
+  "dist/README.txt": {
+    "bytes": 292,
+    "sha256": "02fa937ea49717594b9ea54e7c8db032399ed643cf2442bd4886582b12a03361"
+  },
+  "dist/studio-install-01.luau": {
+    "bytes": 89497,
+    "sha256": "c8c62a48d338e9c715a2ed512a2230ea81bc31f83e33e4fe5be976139d0c3c30"
+  },
+  "dist/studio-install-02.luau": {
+    "bytes": 89487,
+    "sha256": "a7cf94f0b7845262956c0c9477423111b8e193ed5ccc07cef764ce78c608b505"
+  },
+  "dist/studio-install-03.luau": {
+    "bytes": 90064,
+    "sha256": "119068cb133c38419faa512e28671b69982e48dd8b942e564536dab2cd3bb524"
+  },
+  "dist/studio-install-04.luau": {
+    "bytes": 89375,
+    "sha256": "c291d8d2641ad9efb41a67d740ac82b60790196930a72cdb547a1e2a41d5e320"
+  },
+  "dist/studio-install-05.luau": {
+    "bytes": 89867,
+    "sha256": "79bdc76cd8e5d8fbdc404d188201b360ea23bfa409f1be5004cbb1f6b0432d4c"
+  },
+  "dist/studio-install-06.luau": {
+    "bytes": 63737,
+    "sha256": "5623ef49fd75434318edd2f2cff9a4e44fad9b5edb514bf4843326cedc93bfc4"
+  },
+  "docs/GAME-DESIGN.md": {
+    "bytes": 22434,
+    "sha256": "0fc6eed108ab9ddef0f0bd2b8d6729efaae246251a78e453e13afdcbb0feb345"
+  },
+  "docs/IMPORTED-SNAPSHOT.json": {
+    "bytes": 971,
+    "sha256": "038eb8d04a19eaf7dd92ec518054504f702811fbabbe2669fb59c6e1374d4002"
+  },
+  "docs/MAP-NOTES.md": {
+    "bytes": 2430,
+    "sha256": "648646ad64e9425de4b899bbaaf1568fe1ef445f3aaa25ab65cc3150275783ed"
+  },
+  "docs/RELEASE-STATUS.md": {
+    "bytes": 5288,
+    "sha256": "eea992f0f55c11e10449f0772deb5b7f6cb54e867d502aeb317b091e4aaa7245"
+  },
+  "docs/ROADMAP.md": {
+    "bytes": 2049,
+    "sha256": "87ab5d36b0c0e4869c125a1d361ee729cdfbdf3fb357136f080169e017948dbd"
+  },
+  "PROJECT_INFO.txt": {
+    "bytes": 7743,
+    "sha256": "92b20f877a2a630832cc28e8c0f0d10044b1af1f8ec1ddf34dd1a7cc023b0ba6"
+  },
+  "qa/studio/FeedbackQA.server.luau": {
+    "bytes": 2253,
+    "sha256": "d599f459636a0b376fe4729c93f5be9102f7430d13f0778a466d0d2fc7cd1309"
+  },
+  "qa/studio/GripLifecycle.server.luau": {
+    "bytes": 1648,
+    "sha256": "6ca23f40d118dbafd10a6716e80b777108855516623d94cdc542a67db0147b0b"
+  },
+  "qa/studio/GripObserver.client.luau": {
+    "bytes": 1334,
+    "sha256": "91a3ea97f062cd7b28b9e18b6d59535df477f03ef49e42b6ddb31b24db52d840"
+  },
+  "qa/studio/LayoutTraversalQA.server.luau": {
+    "bytes": 1830,
+    "sha256": "dd951ba09cdada57a725cd6b4664b7b8e8b5f88859956a35489df233f3130dae"
+  },
+  "qa/studio/PairQAClient.client.luau": {
+    "bytes": 461,
+    "sha256": "f5e194cfc7b039c30b81e1d956562292013cc951bbd9204a49e607495477f161"
+  },
+  "qa/studio/PairQADriver.server.luau": {
+    "bytes": 2649,
+    "sha256": "6a91b20a1c39be5f7a3f60d278d3355c0751aba0a07b4ee930cc6279d3529a39"
+  },
+  "README.md": {
+    "bytes": 4130,
+    "sha256": "558d8e3b276a85fb1950d092b0c8052f83631d3eb345b8642d311d8733c659c4"
+  },
+  "requirements.txt": {
+    "bytes": 75,
+    "sha256": "1c33185d67c9c4f205a993de67ab516d087b669a58d5ac6db3bd8dd1938e7793"
+  },
+  "snapshots/local-place-unverified.rbxl": {
+    "bytes": 161090,
+    "sha256": "5914480925a9b5591866d10c47da9415a47417038199f296f65e6efd544a5515"
+  },
+  "snapshots/MovingMayhem-current.rbxm": {
+    "bytes": 54331,
+    "sha256": "a7eb767a7d1e2809378a09750ed8b3136b7ceae802d571e9b6f67b79324ea9ae"
+  },
+  "snapshots/native-restore-reference.luau": {
+    "bytes": 75055,
+    "sha256": "225b8ab174c2d8d52efe219934dcdd6a49a6ae2bdff0f07741e3da475104ecb5"
+  },
+  "src/MayhemClient.client.luau": {
+    "bytes": 20216,
+    "sha256": "06b334376e3088b00aba63990040f17cb7e4163713805c1d54c7d1b1fbfeabdf"
+  },
+  "src/MayhemServer.server.luau": {
+    "bytes": 15138,
+    "sha256": "628d5ca43f69569663d6fe66ade46ca220011db22f7bfbff965e57e6e5599706"
+  },
+  "tools/build.py": {
+    "bytes": 3824,
+    "sha256": "73febd8fcd51f54213ba09ea329dd128f8dcdcc281de0fbab4ec282a0d55c37e"
+  },
+  "tools/import_local_snapshot.py": {
+    "bytes": 3122,
+    "sha256": "c0e6d4b5889368b8157f1a238c5d08ae3241a4a3a6f3cd405f9f163414505c00"
+  },
+  "tools/package.py": {
+    "bytes": 1603,
+    "sha256": "fdd279ad33933137f1f899fec65b0132feb9c97065a41fc3741fb10952ab9dd3"
+  },
+  "tools/test_build.py": {
+    "bytes": 1543,
+    "sha256": "9c55794c951704501777b4b0d52babcc2d5c4233cb9f3cb395120119ebfab29a"
+  },
+  "tools/verify.py": {
+    "bytes": 1570,
+    "sha256": "41f6f592c4ca3d22ad21abb33eaa71b78710880ca72e5e9cdad2a59dcc550c42"
+  },
+  "world/extensions.luau": {
+    "bytes": 198,
+    "sha256": "9b939cf97b44bd61c5ac4901a23048e1dcbdd64e2b5dd3916e2fde8475193ca9"
+  },
+  "world/finalize.luau": {
+    "bytes": 454,
+    "sha256": "315f1fbbb9aaa6abb0fe9ab398e80c3249be7063a5d328190d9771f49e8ab944"
+  },
+  "world/scene.luau": {
+    "bytes": 473686,
+    "sha256": "5600a0914966b7afbb7525da23d3f6f50ca4b561ab7ee9531e72a5c0f5a60298"
+  }
+}

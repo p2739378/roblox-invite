@@ -1,0 +1,26 @@
+{
+  "imported_on": "2026-11-04",
+  "files": {
+    "src/MayhemServer.server.luau": {
+      "bytes": 15138,
+      "sha256": "628d5ca43f69569663d6fe66ade46ca220011db22f7bfbff965e57e6e5599706"
+    },
+    "src/MayhemClient.client.luau": {
+      "bytes": 20216,
+      "sha256": "06b334376e3088b00aba63990040f17cb7e4163713805c1d54c7d1b1fbfeabdf"
+    },
+    "snapshots/MovingMayhem-current.rbxm": {
+      "bytes": 54331,
+      "sha256": "a7eb767a7d1e2809378a09750ed8b3136b7ceae802d571e9b6f67b79324ea9ae"
+    },
+    "snapshots/local-place-unverified.rbxl": {
+      "bytes": 161090,
+      "sha256": "5914480925a9b5591866d10c47da9415a47417038199f296f65e6efd544a5515"
+    },
+    "snapshots/native-restore-reference.luau": {
+      "bytes": 75055,
+      "sha256": "225b8ab174c2d8d52efe219934dcdd6a49a6ae2bdff0f07741e3da475104ecb5"
+    }
+  },
+  "note": "Hashes describe import baseline, not future edited sources. The rbxl snapshot freshness is unverified."
+}
